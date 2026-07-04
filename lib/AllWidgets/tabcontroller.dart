@@ -34,7 +34,6 @@ class _StateTabController extends State<TabControllerScreen>{
             color: Color(0xFFE6FFFF)
           ),
           child: TabBarView(
-
             children: [
               Container(alignment: Alignment.center,child: Text("Cloudy Weather", style: TextStyle(color: Color(0xFF002929), fontSize: 22, fontWeight: FontWeight.bold),)),
               Container(alignment: Alignment.center,child: Text("Sunny Weather", style: TextStyle(color: Color(0xFF002929), fontSize: 22, fontWeight: FontWeight.bold),)),

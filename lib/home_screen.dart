@@ -1,3 +1,6 @@
+import 'package:first_app/AllWidgets/home_widget.dart';
+import 'package:first_app/Layout/home_layout.dart';
+import 'package:first_app/animation/home_animation.dart';
 import 'package:first_app/scaffoldClass/appbarCustom.dart';
 import 'package:first_app/widgets/rounded_btn.dart';
 import 'package:flutter/material.dart';
@@ -22,12 +25,12 @@ class HomeScreen extends StatelessWidget {
                   Container(
                     width: 350,
                     child: RoundedButtonBlue(
-                      btnName: "progress bar",
+                      btnName: "Layouts",
                       callback: (){
                         Navigator.push(
                             context,
                             MaterialPageRoute(
-                                builder: (context)=> ProgressBar())
+                                builder: (context)=> HomeLayout())
                         );
                       },
                     ),
@@ -37,12 +40,12 @@ class HomeScreen extends StatelessWidget {
                   Container(
                     width: 350,
                     child: RoundedButtonBlue(
-                      btnName: "Card Widget",
+                      btnName: "Animation",
                       callback: (){
                         Navigator.push(
                             context,
                             MaterialPageRoute(
-                                builder: (context)=> CardWidget())
+                                builder: (context)=> HomeAnimation())
                         );
                       },
                     ),
@@ -51,72 +54,17 @@ class HomeScreen extends StatelessWidget {
                   SizedBox(
                     width: 350,
                     child: RoundedButtonBlue(
-                      btnName: "Card Widget",
+                      btnName: "Widget",
                       callback: (){
                         Navigator.push(
                             context,
                             MaterialPageRoute(
-                                builder: (context)=> CardWidget())
+                                builder: (context)=> HomeWidget())
                         );
                       },
                     ),
                   ),
-                  const SizedBox(height: 10,),
-                  SizedBox(
-                    width: 350,
-                    child: RoundedButtonBlue(
-                      btnName: "Card Widget",
-                      callback: (){
-                        Navigator.push(
-                            context,
-                            MaterialPageRoute(
-                                builder: (context)=> CardWidget())
-                        );
-                      },
-                    ),
-                  ),
-                  const SizedBox(height: 10,),
-                  SizedBox(
-                    width: 350,
-                    child: RoundedButtonBlue(
-                      btnName: "Card Widget",
-                      callback: (){
-                        Navigator.push(
-                            context,
-                            MaterialPageRoute(
-                                builder: (context)=> CardWidget())
-                        );
-                      },
-                    ),
-                  ),
-                  const SizedBox(height: 10,),
-                  SizedBox(
-                    width: 350,
-                    child: RoundedButtonBlue(
-                      btnName: "Card Widget",
-                      callback: (){
-                        Navigator.push(
-                            context,
-                            MaterialPageRoute(
-                                builder: (context)=> CardWidget())
-                        );
-                      },
-                    ),
-                  ),
-                  const SizedBox(height: 10,),
-                  SizedBox(
-                    width: 350,
-                    child: RoundedButtonBlue(
-                      btnName: "Card Widget",
-                      callback: (){
-                        Navigator.push(
-                          context,
-                          MaterialPageRoute(
-                            builder: (context)=> CardWidget())
-                        );
-                      },
-                    ),
-                  ),
+
                   const SizedBox(height: 10,),
                 ],
               ),

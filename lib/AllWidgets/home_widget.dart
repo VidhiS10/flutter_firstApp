@@ -1,3 +1,5 @@
+import 'package:first_app/AllWidgets/TimeLine/basic_build_time_line.dart';
+import 'package:first_app/AllWidgets/carousel_slider.dart';
 import 'package:first_app/AllWidgets/page_view.dart';
 import 'package:first_app/AllWidgets/progress_bar.dart';
 import 'package:first_app/AllWidgets/rangeSlider.dart';
@@ -5,6 +7,8 @@ import 'package:first_app/AllWidgets/richtext.dart';
 import 'package:first_app/AllWidgets/snack_bar.dart';
 import 'package:first_app/AllWidgets/tabcontroller.dart';
 import 'package:first_app/AllWidgets/texfieldscreen.dart';
+import 'package:first_app/AllWidgets/toggle_switch.dart';
+import 'package:first_app/AllWidgets/upload_file.dart';
 import 'package:first_app/AllWidgets/wrap.dart';
 import 'package:first_app/scaffoldClass/appbarCustom.dart';
 import 'package:first_app/widgets/rounded_btn.dart';
@@ -21,7 +25,6 @@ import 'gradientEg.dart';
 import 'inkwell_widget.dart';
 import 'layout_builder.dart';
 import 'media_query.dart';
-import 'navigator.dart';
 
 class HomeWidget extends StatelessWidget {
   const HomeWidget({super.key});
@@ -38,6 +41,50 @@ class HomeWidget extends StatelessWidget {
               child: Column(
                 spacing: 20,
                 children: [
+                  CommonBtn(
+                    btnName: "CarouselSlider",
+                    callback: (){
+                      Navigator.push(
+                          context,
+                          MaterialPageRoute(
+                              builder: (context) => CarouselSliderExample()
+                          )
+                      );
+                    },
+                  ),
+                  CommonBtn(
+                    btnName: "Toggle Switch",
+                    callback: (){
+                      Navigator.push(
+                          context,
+                          MaterialPageRoute(
+                              builder: (context) => ToggleSwitch()
+                          )
+                      );
+                    },
+                  ),
+                  CommonBtn(
+                    btnName: "Upload File",
+                    callback: (){
+                      Navigator.push(
+                          context,
+                          MaterialPageRoute(
+                              builder: (context) => UploadFile()
+                          )
+                      );
+                    },
+                  ),
+                  CommonBtn(
+                    btnName: "Order Status",
+                    callback: (){
+                      Navigator.push(
+                          context,
+                          MaterialPageRoute(
+                              builder: (context) => BasicBuildTimeLine()
+                          )
+                      );
+                    },
+                  ),
                   CommonBtn(
                     btnName: "Asset Image",
                     callback: (){

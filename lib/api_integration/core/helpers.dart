@@ -23,18 +23,5 @@ class AppHelper {
     );
   }
 
-  static void showLoadingDialog({String message ="loading..."}){
-    Get.dialog(
-      AlertDialog(
-        content: Row(
-          children: [
-            const CircularProgressIndicator(),
-            const SizedBox(width: 16,),
-            Text(message)
-          ],
-        ),
-      ),
-      barrierDismissible: false
-    );
-  }
+
 }

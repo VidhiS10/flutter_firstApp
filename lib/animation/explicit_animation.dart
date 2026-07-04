@@ -30,9 +30,7 @@ class _ExplicitAnimationExampleState extends State<ExplicitAnimationExample>
     fadeAnim = Tween<double>(begin: 0.0, end: 1.0).animate(controller);
     scaleAnim = Tween<double>(begin: 0.5, end: 1.2).animate(controller);
     rotateAnim = Tween<double>(begin: 0.0, end: 1.0).animate(controller);
-    slideAnim =
-        Tween<Offset>(begin: const Offset(-1, 0), end: Offset.zero)
-            .animate(controller);
+    slideAnim = Tween<Offset>(begin: const Offset(-1, 0), end: Offset.zero).animate(controller);
   }
 
   @override

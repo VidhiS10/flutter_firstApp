@@ -8,6 +8,7 @@ import 'package:first_app/home_screen.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get_state_manager/src/rx_flutter/rx_getx_widget.dart';
 import 'AllWidgets/layout_builder.dart';
+import 'AllWidgets/texfieldscreen.dart';
 import 'GetX/getx_internationalisation.dart';
 import 'Layout/home_layout.dart';
 
@@ -30,7 +31,7 @@ class MyApp extends StatelessWidget {
         colorScheme: .fromSeed(seedColor: Colors.blue),
       ),
 
-      home: HomeAnimation(),
+      home: HomeScreen(),
 
       // home: Splashscreen(),
     );

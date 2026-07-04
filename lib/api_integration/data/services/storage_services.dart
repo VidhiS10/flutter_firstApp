@@ -44,6 +44,7 @@ class StorageServices extends GetxService {
   void setToken(String token) => _box.write('token', token);
   void removeToken() => _box.remove('token');
 
+
   String? getLanguage() => _box.read('language');
   void setLanguage(String language) => _box.write('language', language);
 

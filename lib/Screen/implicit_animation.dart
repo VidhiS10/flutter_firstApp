@@ -140,7 +140,7 @@ class _ImplicitAnimationExampleState extends State<ImplicitAnimationExample> {
               duration: const Duration(milliseconds: 500),
               child: toggle
                   ? const Icon(Icons.favorite,
-                  key: ValueKey(1), color: Colors.red, size: 40)
+                  key: ValueKey(1), color: Color(0xffff0000), size: 40)
                   : const Icon(Icons.favorite_border,
                   key: ValueKey(2), size: 40),
             ),
