@@ -5,7 +5,9 @@ import 'package:first_app/Screen/implicit_animation.dart';
 import 'package:first_app/Screen/splashscreen.dart';
 import 'package:first_app/animation/home_animation.dart';
 import 'package:first_app/home_screen.dart';
+import 'package:first_app/office/sevenWonder/view.dart';
 import 'package:flutter/material.dart';
+import 'package:get/get.dart';
 import 'package:get/get_state_manager/src/rx_flutter/rx_getx_widget.dart';
 import 'AllWidgets/layout_builder.dart';
 import 'AllWidgets/texfieldscreen.dart';
@@ -15,7 +17,22 @@ import 'Layout/home_layout.dart';
 
 
 void main() {
-  runApp(MyApp());
+  runApp(OfficeWork());
+  // runApp(MyApp());
+}
+
+class OfficeWork extends StatelessWidget {
+  const OfficeWork({super.key});
+  @override
+  Widget build(BuildContext context) {
+    return GetMaterialApp(
+
+      // initialBinding: AllBinding(),
+      title: "office work",
+      debugShowCheckedModeBanner: false,
+      home: SevenWondersScreen(),
+    );
+  }
 }
 
 class MyApp extends StatelessWidget {

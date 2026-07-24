@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "name": "Great Wall of China",
+    "latitude": 40.4409927,
+    "longitude": 116.5589562,
+    "image": "1.webp",
+    "description": "One of the most iconic structures in the world, stretching over 13,000 miles across northern China."
+  },
+  {
+    "id": 2,
+    "name": "Petra, Jordan",
+    "latitude": 30.32864667,
+    "longitude": 35.44243119,
+    "image": "2.webp",
+    "description": "An ancient Nabatean city carved from rose-colored sandstone cliffs in southern Jordan."
+  },
+  {
+    "id": 3,
+    "name": "Christ the Redeemer",
+    "latitude": -22.95187149,
+    "longitude": -43.21016809,
+    "image": "3.webp",
+    "description": "An iconic Art Deco statue overlooking Rio de Janeiro, Brazil from Corcovado mountain."
+  },
+  {
+    "id": 4,
+    "name": "Machu Picchu, Peru",
+    "latitude": -13.16507087,
+    "longitude": -72.54471537,
+    "image": "4.webp",
+    "description": "An ancient Incan citadel set high in the Andes Mountains of Peru."
+  },
+  {
+    "id": 5,
+    "name": "Colosseum, Italy",
+    "latitude": 41.889789,
+    "longitude": 12.491284,
+    "image": "7.webp",
+    "description": "An ancient amphitheater in Rome symbolizing the power and grandeur of the Roman Empire."
+  },
+  {
+    "id": 6,
+    "name": "Chichen Itza, Mexico",
+    "latitude": 20.68343382,
+    "longitude": -88.56835411,
+    "image": "6.webp",
+    "description": "A large pre-Columbian archaeological site featuring the famous pyramid El Castillo."
+  },
+  {
+    "id": 7,
+    "name": "Taj Mahal, India",
+    "latitude": 27.1733511,
+    "longitude": 78.042109,
+    "image": "5.webp",
+    "description": "An ivory-white marble mausoleum built by Mughal emperor Shah Jahan in Agra, India."
+  }
+]
